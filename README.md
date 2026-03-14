@@ -50,7 +50,8 @@ pip install -r requirements.txt
 ```
 **Bước 2: Chuẩn bị dữ liệu**  
 Tải file `yield_df.csv` (Dataset Crop Yield từ Kaggle) và đặt vào thư mục `data/raw/`.  
-Tải bộ dữ liệu gốc tại: [Crop Yield Dataset](https://www.kaggle.com/datasets/patelris/crop-yield-prediction-dataset/data).
+Tải bộ dữ liệu gốc tại: [Crop Yield Dataset](https://www.kaggle.com/datasets/patelris/crop-yield-prediction-dataset/data).  
+Tạo thư mục `data/raw/` (nếu chưa có) và dán file vừa tải vào đó.
 
 **Bước 3: Chạy Pipeline**  
 Mở và chạy lần lượt các file trong thư mục `notebooks/` theo thứ tự từ `01` đến `05` để xem toàn bộ quá trình Khám phá, Tiền xử lý, Khai phá và Huấn luyện mô hình.
